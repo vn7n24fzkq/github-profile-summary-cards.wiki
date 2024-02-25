@@ -1,1 +1,1 @@
-Welcome to the github-profile-summary-cards wiki!
+This is a Home page.
